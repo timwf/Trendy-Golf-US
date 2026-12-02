@@ -231,7 +231,7 @@
           "type": "card",
           "settings": {
             "heading": "Men",
-            "image": "shopify://shop_images/ChatGPT_Image_Sep_28_2026_09_29_03_AM.png",
+            "image": "shopify://shop_images/Mens_card_1254x1254_a69d6526-1be1-4bce-9cb2-35760ba6f334.jpg",
             "link": "shopify://collections/mens-golf-clothing",
             "button_label": "SHOP NOW"
           }
@@ -240,7 +240,7 @@
           "type": "card",
           "settings": {
             "heading": "Women",
-            "image": "shopify://shop_images/ChatGPT_Image_Sep_28_2026_09_47_11_AM.png",
+            "image": "shopify://shop_images/Womens_card_1254x1254_9bac9c68-085c-48c0-8809-4e4d7d599898.jpg",
             "link": "shopify://collections/womens-clothing",
             "button_label": "SHOP NOW"
           }
