@@ -71,7 +71,7 @@
           "name": "NEW IN MALBON",
           "settings": {
             "desktop_alignment": "middle-left",
-            "mobile_alignment": "middle-left",
+            "mobile_alignment": "bottom-center",
             "subheading": "NEW IN",
             "heading_first": true,
             "heading": "MALBON",
