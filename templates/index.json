@@ -66,6 +66,32 @@
             "button_style": "white"
           }
         },
+        "slide_jlindeberg": {
+          "type": "slide",
+          "name": "NEW IN MALBON",
+          "settings": {
+            "desktop_alignment": "middle-left",
+            "mobile_alignment": "middle-left",
+            "subheading": "NEW IN",
+            "heading_first": true,
+            "heading": "MALBON",
+            "heading_size": "h1",
+            "use_as_page_h1": false,
+            "heading_font": "serif",
+            "media_type": "video",
+            "image": "shopify://shop_images/Saturn_banner_desktop_1672x941_88392836-0d34-4ea8-8fe8-debc45a1a1b1.jpg",
+            "tablet_image": "shopify://shop_images/Saturn_banner_tablet_1386x1135_2e9cf80e-e223-4611-8690-7e1186d5b026.jpg",
+            "mobile_image": "shopify://shop_images/Saturn_banner_desktop_1672x941_db949721-eba4-4b2f-80d8-7e0eafb2a883.jpg",
+            "video_url": "",
+            "video_url_mobile": "",
+            "hosted_video_url": "",
+            "hosted_video_url_mobile": "",
+            "slide_duration": 7,
+            "button_label": "Shop now",
+            "button_link": "shopify://collections/mens-malbon-golf",
+            "button_style": "white"
+          }
+        },
         "slide_ralph_lauren": {
           "type": "slide",
           "name": "Ralph Lauren",
@@ -92,34 +118,9 @@
             "button_style": "white"
           }
         },
-        "slide_jlindeberg": {
-          "type": "slide",
-          "name": "adidas Originals",
-          "settings": {
-            "desktop_alignment": "bottom-center",
-            "mobile_alignment": "bottom-center",
-            "subheading": "NEW IN",
-            "heading_first": false,
-            "heading": "adidas Golf Originals",
-            "heading_size": "h1",
-            "use_as_page_h1": false,
-            "heading_font": "serif",
-            "media_type": "video",
-            "image": "shopify://shop_images/ChatGPT_Image_Sep_22_2026_09_24_42_AM_1.png",
-            "tablet_image": "shopify://shop_images/ChatGPT_Image_Sep_22_2026_09_24_42_AM_1_d33afcba-bdbe-4d04-8882-0adccdf052b2.png",
-            "mobile_image": "shopify://shop_images/ChatGPT_Image_Sep_22_2026_09_26_25_AM_1.png",
-            "video_url": "",
-            "video_url_mobile": "",
-            "hosted_video_url": "",
-            "hosted_video_url_mobile": "",
-            "slide_duration": 7,
-            "button_label": "Shop now",
-            "button_link": "shopify://collections/adidas-golf-originals",
-            "button_style": "transparent"
-          }
-        },
         "slide_gfore": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "desktop_alignment": "middle-right",
             "mobile_alignment": "bottom-center",
@@ -193,8 +194,8 @@
       "block_order": [
         "slide_payntr",
         "slide_xwzUGq",
-        "slide_ralph_lauren",
         "slide_jlindeberg",
+        "slide_ralph_lauren",
         "slide_gfore",
         "slide_jVxeAc",
         "slide_1"
