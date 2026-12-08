@@ -16,7 +16,7 @@
       "settings": {
         "show_newsletter": true,
         "newsletter_heading": "Get 10% off your first order",
-        "newsletter_text": "<p>Subscribe to learn about new products and offers, and get 10% off your first order.</p><p>Excludes Sale items, full price items only.</p>",
+        "newsletter_text": "<p>Subscribe to learn about new products and offers, and get 10% off your first order of full-price items. Excludes sale items</p>",
         "newsletter_button": "Subscribe",
         "newsletter_success": "Thanks for subscribing! Keep an eye on your inbox.",
         "newsletter_disclaimer": "<p>By subscribing, you agree to receive marketing emails from TRENDYGOLF. Unsubscribe at any time.</p>",
