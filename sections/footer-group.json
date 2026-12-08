@@ -14,6 +14,14 @@
     "footer": {
       "type": "footer",
       "settings": {
+        "show_newsletter": true,
+        "newsletter_heading": "Get 10% off your first order",
+        "newsletter_text": "<p>Subscribe to learn about new products and offers, and get 10% off your first order.</p><p>Excludes Sale items, full price items only.</p>",
+        "newsletter_button": "Subscribe",
+        "newsletter_success": "Thanks for subscribing! Keep an eye on your inbox.",
+        "newsletter_disclaimer": "<p>By subscribing, you agree to receive marketing emails from TRENDYGOLF. Unsubscribe at any time.</p>",
+        "show_logo": true,
+        "brand_text": "<p>Premium golf apparel, footwear and accessories from the brands you love.</p>",
         "email": "tara@trendygolf.com",
         "phone": "561-941-GOLF (4653)",
         "phone_link": "+15619414653",
@@ -23,19 +31,11 @@
         "menu_2_heading": "Help",
         "menu_3": "",
         "menu_3_heading": "The Club",
-        "menu_legal": "footer-2026-legal",
-        "copyright_text": "",
-        "show_logo": true,
-        "show_payment_icons": true,
-        "show_newsletter": true,
-        "newsletter_heading": "Get 10% off your first order",
-        "newsletter_text": "<p>Subscribe to learn about new products and offers, and get 10% off your first order.</p>",
-        "newsletter_button": "Subscribe",
-        "newsletter_success": "Thanks for subscribing! Keep an eye on your inbox.",
-        "newsletter_disclaimer": "<p>By subscribing, you agree to receive marketing emails from TRENDYGOLF. Unsubscribe at any time.</p>",
         "menu_4": "footer-2026-about",
         "menu_4_heading": "About",
-        "brand_text": "<p>Premium golf apparel, footwear and accessories from the brands you love.</p>"
+        "menu_legal": "footer-2026-legal",
+        "copyright_text": "",
+        "show_payment_icons": true
       }
     }
   },
